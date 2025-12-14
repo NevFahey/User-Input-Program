@@ -1,0 +1,39 @@
+Function reverseFileContents(inputFile, outputFile)
+	open the inputFile
+	open the outputFile
+
+	set content equal to empty string
+	
+	while there are characters in inputFile
+		read and append to content
+	end while
+	
+	reverse the content
+	
+	write the content to the outputFile
+	
+	close both files
+END of function 
+
+MAIN Program
+
+	set the path for the text files
+	"/Users/nevin/Desktop/"
+	set originalFile to CSC450_CT5_mod5.txt
+	set reversedFile to CSC450-mod5-reverse.txt
+	if file cannot be opened
+		print error
+	
+	Prompt the user to enter text for original file
+	"Enter text to append to CSC450_CT5_mod5.txt file: "
+	read the input and write to file
+	
+	close the originalFile
+	
+	Call the reverse function
+	reverseFileContents(originalFile, reversedFile)
+	
+	print "Successful append"
+	print "Reversed contents successfully"
+	
+END of program
